@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "9e5e",
+      "firstName": "Tushar kumar",
+      "lastName": "MEENA",
+      "phone": "8920136501",
+      "email": "tmeena202@gmail.com"
+    },
+    {
+      "id": "061c",
+      "firstName": "Puskhar",
+      "lastName": "Kumar",
+      "phone": "9999999999",
+      "email": "puskar@gmail.com"
+    }
+  ]
+}
