@@ -1,6 +1,7 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:3001/users";
+const BASE = import.meta.env.VITE_API_URL || "http://localhost:3001";
+const API_URL = `${BASE.replace(/\/$/, "")}/users`;
 
 export const getUsers = async () => {
   return await axios.get(API_URL);

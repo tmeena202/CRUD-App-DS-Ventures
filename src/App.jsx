@@ -3,7 +3,7 @@ import UserForm from "./components/UserForm";
 import UserList from "./components/UserList";
 import Loader from "./components/Loader";
 
-import { getUsers, addUser, updateUser, deleteUser } from "./api/userApi";
+import { getUsers, addUser, updateUser, deleteUser } from "./api/userAPI";
 
 export default function App() {
   const [users, setUsers] = useState([]);
